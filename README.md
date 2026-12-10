@@ -1,0 +1,2 @@
+# Espaço Sorriso
+Protótipo responsivo em HTML, CSS e JavaScript, sem build. Abra index.html ou importe o repositório na Vercel, Framework Preset: Other. O logotipo deriva da imagem fornecida. As ilustrações são vetoriais com efeito 3D, não modelos 3D reais. Não há envio ou coleta de dados. Antes de publicação comercial, validar serviços, contatos, endereço, identificação do responsável técnico/CRO e requisitos do plano Vercel.
